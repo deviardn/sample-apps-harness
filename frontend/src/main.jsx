@@ -62,7 +62,7 @@ function App() {
         </ul>
       )}
       <p>
-        <strong>Total pengeluaran: {rupiah.format(total)}</strong>
+        <strong>Total pengeluaran: {rupiah.format(total)}</strong> ({items.length} transaksi)
       </p>
     </main>
   );
