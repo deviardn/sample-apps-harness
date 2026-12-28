@@ -39,6 +39,8 @@ function App() {
     await load();
   });
 
+  const total = items.reduce((sum, item) => sum + item.amount, 0);
+
   return (
     <main style={{ maxWidth: 560, margin: "2rem auto", fontFamily: "system-ui" }}>
       <h1>Pengeluaran</h1>
@@ -59,6 +61,9 @@ function App() {
           ))}
         </ul>
       )}
+      <p>
+        <strong>Total pengeluaran: {rupiah.format(total)}</strong>
+      </p>
     </main>
   );
 }
